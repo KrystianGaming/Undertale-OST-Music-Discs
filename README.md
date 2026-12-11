@@ -27,4 +27,4 @@ List Of OST:
 I started work on this in August 2025, now after nearly a year I decided to get to work and release it. Resource Pack features custom disc descriptions and now playing in ALL laungages,
 it officialy supports 1.15-26.2, but it should work all the way to 1.13.  
   
-_I dont not make any money from this project_
+_I dont make any money from this project_
