@@ -1,9 +1,9 @@
 {
   "pack": {
     "pack_format": 34,
-    "supported_formats": [34, 121],
+    "supported_formats": [34, 129],
     "min_format": 34,
-    "max_format": 121,
+    "max_format": 129,
     "description": "By: Krystian2006 aka. Krystian_Gaming"
   }
 }
