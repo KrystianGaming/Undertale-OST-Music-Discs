@@ -10,7 +10,7 @@ List Of OST:
 - **Disc 11** - Fallen Down
 - **Disc 13** - Bergentrückung + ASGORE
 - **Disc 5** - Bonetrousle
-- **Far** - Sans
+- **Far** - sans.
 - **Lava Chicken** - Death by Glamour
 - **Mall** - Spider Dance
 - **Mellohi** - Finale
